@@ -8,17 +8,17 @@ Here you will find the different Weapon, Armor and relevant weapon information f
 
 
 ##Neolithic Weapons Chart
-|  Weapon Name  |  Image  | Required  Research |  Range | Base Damage |
-| ------------- |:--------|:------------------:| ------:|------------:|
-| Club          |   N/A   |        None        |  Melee |      #      |
-| Shiv          |   N/A   | Alloy Metallurgy I |  Melee |      #      |
-| Spear         |   N/A   |        None        |  Melee |      #      |
-| Shortbow      |   N/A   |        None        |  Range |      #      |
-| Greatbow      |   N/A   |        None        |  Range |      #      |
-| Stone         |   N/A   |        None        |  Melee |      #      |
-| Axe           |   N/A   | Alloy Metallurgy I |  Melee |      #      |
-| Atlatl        |   N/A   |        None        |  Melee |      #      |
-| Knife         |   N/A   |        None        |  Melee |      #      |
+|  Weapon Name  |  Image  | Required  Research | Range | Base Damage |
+| ------------- |:--------:|:------------------:| ------:|------------:|
+| Club          |![alt text](http://rimworldwiki.com/images/5/50/Club.png)|        None        | Melee |      #      |
+| Shiv          |![alt text](http://rimworldwiki.com/images/b/b6/Shiv.png)| Alloy Metallurgy I | Melee |      #      |
+| Spear         |![alt text](http://rimworldwiki.com/images/4/4f/Spear.png)|        None        | Melee |      #      |
+| Shortbow      |![alt text](http://rimworldwiki.com/images/d/de/ShortBow.png)|        None        | Range |      #      |
+| Greatbow      |![alt text](http://rimworldwiki.com/images/3/3a/GreatBow.png)|        None        | Range |      #      |
+| Stone         |   N/A   |        None        | Melee |      #      |
+| Axe           |   N/A   | Alloy Metallurgy I | Melee |      #      |
+| Atlatl        |   N/A   |        None        | Melee |      #      |
+| Knife         |   N/A   |        None        | Melee |      #      |
 
 ***
 
